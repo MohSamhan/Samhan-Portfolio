@@ -1,16 +1,91 @@
-# React + Vite
+# Samhan – Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to my personal portfolio website! This project showcases my background, technical skills, software development projects, work experience, and education.
 
-Currently, two official plugins are available:
+## About Me
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+I am a Software Engineering undergraduate currently following a BSc (Hons) Computing Science in Software Engineering (Top-Up) at Kingston University, UK, through ESOFT Metro Campus.
 
-## React Compiler
+I am interested in software engineering, full-stack development, and building practical software solutions.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+- React
+- JavaScript
+- Vite
+- Tailwind CSS
+- Lucide React
+- EmailJS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Portfolio Sections
+
+- **Home** – Introduction and professional profile.
+- **About** – Background and career goals.
+- **Skills** – Technical skills and technologies.
+- **Projects** – Academic and personal software projects.
+- **Experience** – Previous work experience.
+- **Education** – Academic qualifications.
+- **Contact** – Contact form and contact information.
+
+## Featured Projects
+
+- Restaurant POS System
+- Mini POS System
+- SmartStudy – Mobile Application
+- Jewellery Management System
+- HealthMate – Android Application
+- FreshMart Grocery Delivery System
+
+## Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/MohSamhan/Samhan-Portfolio.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd Samhan-Portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Create a `.env` file in the project root and configure your EmailJS environment variables:
+
+```env
+VITE_EMAILJS_SERVICE_ID=your_service_id
+VITE_EMAILJS_TEMPLATE_ID=your_template_id
+VITE_EMAILJS_PUBLIC_KEY=your_public_key
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## Build for Production
+
+```bash
+npm run build
+```
+
+The production files will be generated in the `dist` folder.
+
+## Contact
+
+- **Name:** M.S.M. Samhan
+- **Location:** Chilaw, Sri Lanka
+- **Email:** msamhan8@gmail.com
+- **GitHub:** https://github.com/MohSamhan
+- **LinkedIn:** https://www.linkedin.com/in/mohamed-samhan-sam/
+
+---
+
+© 2026 M.S.M. Samhan. All Rights Reserved.
