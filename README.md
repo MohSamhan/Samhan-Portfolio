@@ -1,90 +1,54 @@
-# Samhan – Personal Portfolio
+# M.S.M. Samhan – Personal Portfolio
 
-Welcome to my personal portfolio website! This project showcases my background, technical skills, software development projects, work experience, and education.
+Welcome to my personal portfolio! This website showcases my background, technical skills, work experience, education, and software development projects.
 
-## About Me
+## 🌐 Live Portfolio
 
-I am a Software Engineering undergraduate currently following a BSc (Hons) Computing Science in Software Engineering (Top-Up) at Kingston University, UK, through ESOFT Metro Campus.
+Visit My Portfolio: https://samhan-portfolio.vercel.app/
 
-I am interested in software engineering, full-stack development, and building practical software solutions.
 
-## Technologies Used
+## 👨‍💻 About Me
 
-- React
-- JavaScript
-- Vite
-- Tailwind CSS
-- Lucide React
-- EmailJS
+I am a Software Engineering undergraduate currently following a BSc (Hons) Computing Science in Software Engineering (Top-Up) awarded by Kingston University, UK, through ESOFT Metro Campus.
+I have experience in IT support, hardware and software troubleshooting, and software development. I am interested in building practical software solutions and continuously improving my development skills.
 
-## Portfolio Sections
+## 🛠️ Technologies
 
-- **Home** – Introduction and professional profile.
-- **About** – Background and career goals.
-- **Skills** – Technical skills and technologies.
-- **Projects** – Academic and personal software projects.
-- **Experience** – Previous work experience.
-- **Education** – Academic qualifications.
-- **Contact** – Contact form and contact information.
+- **Programming Languages:** Java, C#, JavaScript, Dart
+- **Frontend:** React, HTML5, CSS3, Tailwind CSS
+- **Backend:** Node.js, Express.js, REST APIs
+- **Databases:** MySQL, SQL Server, SQLite, Firebase
+- **Desktop & Mobile:** Java Swing, JavaFX, .NET, Flutter
+- **Tools:** Git, GitHub, VS Code, NetBeans, IntelliJ IDEA, Postman
 
-## Featured Projects
+## ✨ Portfolio Features
 
-- Restaurant POS System
-- Mini POS System
-- SmartStudy – Mobile Application
-- Jewellery Management System
-- HealthMate – Android Application
-- FreshMart Grocery Delivery System
+- Personal introduction and professional profile
+- Technical skills and technologies
+- Work experience
+- Education and qualifications
+- Software development projects
+- Contact form
+- CV download
+- Responsive design for desktop and mobile devices
 
-## Run Locally
+## 🚀 Featured Projects
 
-Clone the repository:
+| Project                           | Technologies                              |
+| --------------------------------- | ----------------------------------------- |
+| Restaurant POS System             | React, Node.js, Express, MySQL, Socket.IO |
+| Mini POS System                   | React, Node.js, Express, MySQL            |
+| SmartStudy                        | Flutter, Dart                             |
+| Jewellery Management System       | Java, MySQL                               |
+| HealthMate                        | Java, Android                             |
+| FreshMart Grocery Delivery System | Java, Java Swing, ArrayList               |
 
-```bash
-git clone https://github.com/MohSamhan/Samhan-Portfolio.git
-```
+## 📬 Contact Me
 
-Navigate to the project directory:
-
-```bash
-cd Samhan-Portfolio
-```
-
-Install dependencies:
-
-```bash
-npm install
-```
-
-Create a `.env` file in the project root and configure your EmailJS environment variables:
-
-```env
-VITE_EMAILJS_SERVICE_ID=your_service_id
-VITE_EMAILJS_TEMPLATE_ID=your_template_id
-VITE_EMAILJS_PUBLIC_KEY=your_public_key
-```
-
-Start the development server:
-
-```bash
-npm run dev
-```
-
-## Build for Production
-
-```bash
-npm run build
-```
-
-The production files will be generated in the `dist` folder.
-
-## Contact
-
-- **Name:** M.S.M. Samhan
+- **Email:** [ssamhan8@gmail.com](mailto\:msamhan8@gmail.com)
 - **Location:** Chilaw, Sri Lanka
-- **Email:** msamhan8@gmail.com
-- **GitHub:** https://github.com/MohSamhan
-- **LinkedIn:** https://www.linkedin.com/in/mohamed-samhan-sam/
+- **GitHub:** [MohSamhan](https://github.com/MohSamhan)
+- **LinkedIn:** [M.S.M. Samhan](https://www.linkedin.com/in/mohamed-samhan-sam/)
 
 ---
 
